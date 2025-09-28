@@ -1,4 +1,4 @@
-# urjhams
+# Quan Dinh
 iOS Developer — Swift | SwiftUI | RxSwift | MVVM
 
 [![Swift](https://img.shields.io/badge/Swift-%23FA7343?style=flat-square&logo=swift&logoColor=white)](https://developer.apple.com/swift/)
