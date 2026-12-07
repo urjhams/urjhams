@@ -10,6 +10,8 @@ iOS Developer — Swift | SwiftUI | RxSwift | MVVM
 
 ---
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=urjhams&theme=0)](https://git-wrapped.com/profiles/urjhams)
+
 About
 -----
 I’m an iOS Developer with 4+ years of experience building performant, scalable, and delightful mobile experiences. My work sits at the intersection of polished UI, robust architecture, and real-world integrations (Bluetooth, NFC, background processing). I focus on Swift-first development using UIKit and SwiftUI, and I enjoy designing modular systems and CI/CD pipelines that scale with teams.
