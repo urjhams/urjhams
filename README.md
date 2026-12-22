@@ -10,7 +10,7 @@ iOS Developer — Swift | SwiftUI | RxSwift | MVVM
 
 ---
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=urjhams&theme=0)](https://git-wrapped.com/profiles/urjhams)
+[![@urjhams's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=urjhams&theme=0)](https://git-wrapped.com/2026/urjhams)
 
 About
 -----
